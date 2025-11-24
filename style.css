@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.grid {
+    display: grid;
+
+}
+
+
+.grid-three-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.2rem;
+
+}
+
+section {
+    width: 90%;
+    margin: 3rem auto;
+}
+
+body {
+    background-color: #313647;
+}
+
+.user-card {
+    background-color: rgba(255, 255, 255, 0.945);
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+
+    & h3 {
+        margin-bottom: 0.6rem;
+        font-weight: 400;
+    }
+
+    & p {
+        color: #292424;
+    }
+
+    & span {
+        color: black;
+        font-weight: 700;
+    }
+}
+
+#users_detail {
+    margin: auto;
+    text-align: center;
+    display: block;
+    padding: 0.8rem 1.5rem;
+    background-color: #435663;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 2rem;
+
+}
